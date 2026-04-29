@@ -1,0 +1,1125 @@
+entity_1,entity_2,relationship_level,count,weight
+AI,GIZ,document,1,1
+AI,IoT,document,1,1
+AI,the Jordan Valley,document,1,1
+AI,the Jordanian Ministry of Agriculture,document,1,1
+AMOC,East Coast,document,1,1
+AMOC,East Coast,sentence,1,2
+AMOC,Northern Europe,document,1,1
+AMOC,Northern Europe,sentence,1,2
+AMOC,US,document,1,1
+AMOC,US,sentence,1,2
+AMOC,the Atlantic Meridional Overturning Circulation,document,1,1
+AMOC,the Max Planck Institute for Meteorology,document,1,1
+AMOC,the North Atlantic,document,1,1
+AMOC,the North Atlantic,sentence,1,2
+Abu Dhabi's,Masdar City,document,1,1
+Abu Dhabi's,Masdar City,sentence,1,2
+Abu Dhabi's,the International Renewable Energy Agency,document,1,1
+Acapulco,Mexico,document,1,1
+Acapulco,Mexico,sentence,1,2
+Acapulco,the Eastern Pacific,document,1,1
+Adaptation Gap Report,UNEP,document,1,1
+Adaptation Gap Report,UNEP,sentence,1,2
+Africa,Burkina Faso,document,1,1
+Africa,Chad,document,1,1
+Africa,Kenya,document,1,1
+Africa,Kenya,sentence,1,2
+Africa,Mali,document,1,1
+Africa,Niger,document,1,1
+Africa,Olkaria,document,1,1
+Africa,Olkaria,sentence,1,2
+Africa,Sahel,document,1,1
+Africa,Sahel,sentence,1,2
+Africa,The African Union's Agenda,document,1,1
+Africa,The World Food Programme,document,1,1
+Africa,the African Group of Negotiators,document,1,1
+Africa,the African Union,document,1,1
+Africa,the Japan International Cooperation Agency,document,1,1
+Ajay Banga,South Asia,document,1,1
+Ajay Banga,Sub-Saharan Africa,document,1,1
+Ajay Banga,The World Bank,document,1,1
+Ajay Banga,World Bank,document,1,1
+Ajay Banga,World Bank,sentence,1,2
+Al Tafila,Jordan,document,1,1
+Al Tafila,Jordan,sentence,1,2
+Al Tafila,Mediterranean,document,1,1
+Alaska,Siberia,document,1,1
+Alaska,Siberia,sentence,1,2
+Alaska,the National Academy of Sciences,document,1,1
+Alaska,the National Academy of Sciences,sentence,1,2
+Algeria,Greece,document,1,1
+Algeria,Greece,sentence,1,2
+Algeria,Mediterranean,document,1,1
+Algeria,Mediterranean,sentence,1,2
+Algeria,Sicily,document,1,1
+Algeria,Tunisia,document,1,1
+Algeria,Tunisia,sentence,1,2
+Algeria,Turkey,document,1,1
+Algeria,Turkey,sentence,1,2
+Alps,The Aletsch Glacier,document,1,1
+Alps,The Aletsch Glacier,sentence,1,2
+Alps,The World Glacier Monitoring Service,document,1,1
+Amazon,Brazil,document,1,1
+Amazon,Brazil,sentence,1,2
+Amazon,Germany,document,1,1
+Amazon,IBAMA,document,1,1
+Amazon,Lula da Silva,document,1,1
+Amazon,Lula da Silva,sentence,1,2
+Amazon,Ministry of Environment and Climate Change,document,1,1
+Amazon,Ministry of Environment and Climate Change,sentence,1,2
+Amazon,Norway,document,1,1
+Amazon,the Amazon Fund,document,1,1
+Amman,Aqaba,document,1,1
+Amman,Aqaba,sentence,1,2
+Amman,Baghdad,document,2,2
+Amman,Baghdad,sentence,2,4
+Amman,Disi Water Conveyance Project,document,1,1
+Amman,Disi Water Conveyance Project,sentence,1,2
+Amman,El Nino,document,1,1
+Amman,Jordan,document,2,2
+Amman,Jordan,sentence,1,2
+Amman,Riyadh,document,2,2
+Amman,Riyadh,sentence,2,4
+Amman,South Asia,document,1,1
+Amman,The Global Heat Health Information Network,document,1,1
+Amman,The Jordanian Department of Meteorology,document,1,1
+Amman,The Ministry of Health,document,1,1
+Amman,The Royal Scientific Society,document,1,1
+Amman,The Royal Scientific Society,sentence,1,2
+Amman,WHO,document,1,1
+Amman,WHO,sentence,1,2
+Amman,rainwater harvesting,document,1,1
+Amman,rainwater harvesting,sentence,1,2
+Amman,the Middle East,document,1,1
+Amman,the Northern Hemisphere,document,1,1
+Annual Review of Marine Science,Arctic,document,1,1
+Annual Review of Marine Science,the Southern Ocean,document,1,1
+Antarctic,Antarctica,document,1,1
+Antarctic,NASA,document,1,1
+Antarctic,NOAA,document,1,1
+Antarctic,Nature Climate Change,document,1,1
+Antarctic,Nature Climate Change,sentence,1,2
+Antarctic,West Antarctic Ice Sheet,document,1,1
+Antarctic,the Alfred Wegener Institute,document,1,1
+Antarctic,the Alfred Wegener Institute,sentence,1,2
+Antarctic,the Doomsday Glacier,document,1,1
+Antarctic,the Montreal Protocol,document,1,1
+Antarctic ice,Antarctic sea,document,1,1
+Antarctic ice,The British Antarctic Survey,document,1,1
+Antarctic sea,Carlo Buontempo,document,1,1
+Antarctic sea,Copernicus,document,1,1
+Antarctic sea,Copernicus Climate Change Service,document,1,1
+Antarctic sea,El Nino,document,1,1
+Antarctic sea,El Nino,sentence,1,2
+Antarctic sea,Saharan,document,1,1
+Antarctic sea,Saharan,sentence,1,2
+Antarctic sea,The British Antarctic Survey,document,1,1
+Antarctic sea,The British Antarctic Survey,sentence,1,2
+Antarctic sea,The European Space Agency's,document,1,1
+Antarctica,NASA,document,1,1
+Antarctica,NOAA,document,1,1
+Antarctica,the Montreal Protocol,document,1,1
+Antarctica,the Montreal Protocol,sentence,1,2
+Antonio Guterres,COP,document,1,1
+Antonio Guterres,COP,sentence,1,2
+Antonio Guterres,IPCC,document,1,1
+Aqaba,Disi Water Conveyance Project,document,1,1
+Aqaba,Disi Water Conveyance Project,sentence,1,2
+Aqaba,Jordan,document,1,1
+Aqaba,Jordan,sentence,1,2
+Arctic,Arctic sea,document,1,1
+Arctic,Boulder,document,1,1
+Arctic,Boulder,sentence,1,2
+Arctic,Colorado,document,1,1
+Arctic,Colorado,sentence,1,2
+Arctic,Nature Communications,document,1,1
+Arctic,Nature Communications,sentence,1,2
+Arctic,the National Snow and Ice Data Center,document,1,1
+Arctic,the National Snow and Ice Data Center,sentence,1,2
+Arctic,the Southern Ocean,document,1,1
+Arctic,the Southern Ocean,sentence,1,2
+Arctic sea,Boulder,document,1,1
+Arctic sea,Colorado,document,1,1
+Arctic sea,the National Snow and Ice Data Center,document,1,1
+Arizona,ETH Zurich,document,1,1
+Arizona,North Africa,document,1,1
+Arizona,Phoenix,document,1,1
+Arizona,Phoenix,sentence,1,2
+Arizona,Southern Europe,document,1,1
+Arizona,The World Weather Attribution,document,1,1
+Arizona,the Middle East,document,1,1
+Arizona,the Northern Hemisphere,document,1,1
+Asia,Europe,document,1,1
+Asia,Europe,sentence,1,2
+Asia,Kush Himalayan,document,1,1
+Asia,Kush Himalayan,sentence,1,2
+Asia,NEOM,document,1,1
+Asia,NEOM,sentence,1,2
+Asia,Saudi Arabia,document,1,1
+Asia,Saudi Arabia,sentence,1,2
+Asia,The Middle East's,document,1,1
+Asia,the Hydrogen Council,document,1,1
+Asia,the United Nations,document,1,1
+Atmospheric CO2,Hawaii,document,1,1
+Atmospheric CO2,Hawaii,sentence,1,2
+Atmospheric CO2,NOAA,document,1,1
+Atmospheric CO2,NOAA,sentence,1,2
+Australia,Kiribati,document,1,1
+Australia,Pacific Island,document,1,1
+Australia,Tuvalu,document,1,1
+Australia,Tuvalu,sentence,1,2
+Australia,the Marshall Islands',document,1,1
+Azraq,IKEA Foundation,document,1,1
+Azraq,IKEA Foundation,sentence,1,2
+Azraq,Jordan,document,1,1
+Azraq,Jordan,sentence,1,2
+Azraq,UNHCR,document,1,1
+Azraq,UNHCR,sentence,1,2
+Baghdad,El Nino,document,1,1
+Baghdad,Riyadh,document,2,2
+Baghdad,Riyadh,sentence,2,4
+Baghdad,South Asia,document,1,1
+Baghdad,The Global Heat Health Information Network,document,1,1
+Baghdad,the Middle East,document,1,1
+Baghdad,the Northern Hemisphere,document,1,1
+Ban Ki-moon,Bill Gates,document,1,1
+Ban Ki-moon,Bill Gates,sentence,1,2
+Ban Ki-moon,The Global Commission on Adaptation,document,1,1
+Bangladesh,Jordan,document,1,1
+Bangladesh,Jordan,sentence,1,2
+Bangladesh,Kenya,document,1,1
+Bangladesh,Kenya,sentence,1,2
+Bangladesh,Pacific Island,document,1,1
+Bangladesh,Pacific Island,sentence,1,2
+Bangladesh,Red Cross,document,1,1
+Bangladesh,Red Cross,sentence,1,2
+Bangladesh,Songdo,document,1,1
+Bangladesh,South Korea,document,1,1
+Bangladesh,The Climate Justice Alliance,document,1,1
+Bangladesh,The Global Adaptation Finance Tracker,document,1,1
+Bangladesh,The Green Climate Fund,document,1,1
+Bangladesh,the Congo Basin,document,1,1
+Bangladesh,the Congo Basin,sentence,1,2
+Bill Gates,The Global Commission on Adaptation,document,1,1
+Bolivia,Brazil,document,1,1
+Bolivia,Brazil,sentence,1,2
+Bolivia,The World Resources Institute,document,1,1
+Bolivia,the Democratic Republic of Congo,document,1,1
+Bolivia,the Democratic Republic of Congo,sentence,1,2
+Boulder,Colorado,document,1,1
+Boulder,Colorado,sentence,1,2
+Boulder,the National Snow and Ice Data Center,document,1,1
+Boulder,the National Snow and Ice Data Center,sentence,1,2
+Brazil,Germany,document,1,1
+Brazil,IBAMA,document,1,1
+Brazil,Lula da Silva,document,1,1
+Brazil,Lula da Silva,sentence,1,2
+Brazil,Ministry of Environment and Climate Change,document,1,1
+Brazil,Ministry of Environment and Climate Change,sentence,1,2
+Brazil,Norway,document,1,1
+Brazil,The World Resources Institute,document,1,1
+Brazil,the Amazon Fund,document,1,1
+Brazil,the Democratic Republic of Congo,document,1,1
+Brazil,the Democratic Republic of Congo,sentence,1,2
+Burkina Faso,Chad,document,1,1
+Burkina Faso,Chad,sentence,1,2
+Burkina Faso,Mali,document,1,1
+Burkina Faso,Mali,sentence,1,2
+Burkina Faso,Niger,document,1,1
+Burkina Faso,Niger,sentence,1,2
+Burkina Faso,Sahel,document,1,1
+Burkina Faso,The World Food Programme,document,1,1
+CCS,Gorgon,document,1,1
+CCS,Western Australia,document,1,1
+CCS,the Global CCS Institute,document,1,1
+COP,IPCC,document,1,1
+COP27,Germany,document,1,1
+COP27,Sharm el-Sheikh,document,1,1
+COP27,Sharm el-Sheikh,sentence,1,2
+COP27,UAE,document,1,1
+COP27,United Kingdom,document,1,1
+CRISPR,Saudi Arabia,document,1,1
+CRISPR,Saudi Arabia,sentence,1,2
+CRISPR,Tabuk,document,1,1
+CRISPR,the King Abdullah University of Science and Technology,document,1,1
+CRISPR,the King Abdullah University of Science and Technology,sentence,1,2
+CRISPR,the Middle East,document,1,1
+California,Change Xie Zhenhua,document,1,1
+California,Change Xie Zhenhua,sentence,1,2
+California,China,document,1,1
+California,China,sentence,1,2
+California,John Kerry,document,1,1
+California,John Kerry,sentence,1,2
+California,Sunnylands,document,1,1
+California,Sunnylands,sentence,1,2
+California,US,document,1,1
+California,US,sentence,1,2
+Carbon Border Adjustment Mechanism,EU,document,1,1
+Carbon Border Adjustment Mechanism,The European Union's,document,1,1
+Carbon Border Adjustment Mechanism,The European Union's,sentence,1,2
+Carlo Buontempo,Copernicus,document,1,1
+Carlo Buontempo,Copernicus,sentence,1,2
+Carlo Buontempo,Copernicus Climate Change Service,document,1,1
+Carlo Buontempo,El Nino,document,1,1
+Carlo Buontempo,Saharan,document,1,1
+Carlo Buontempo,The European Space Agency's,document,1,1
+Celeste Saulo,The World Meteorological Organization,document,1,1
+Celeste Saulo,WMO,document,1,1
+Celeste Saulo,WMO,sentence,1,2
+Chad,Mali,document,1,1
+Chad,Mali,sentence,1,2
+Chad,Niger,document,1,1
+Chad,Niger,sentence,1,2
+Chad,Sahel,document,1,1
+Chad,The World Food Programme,document,1,1
+Change Xie Zhenhua,China,document,1,1
+Change Xie Zhenhua,China,sentence,1,2
+Change Xie Zhenhua,John Kerry,document,1,1
+Change Xie Zhenhua,John Kerry,sentence,1,2
+Change Xie Zhenhua,Sunnylands,document,1,1
+Change Xie Zhenhua,Sunnylands,sentence,1,2
+Change Xie Zhenhua,US,document,1,1
+Change Xie Zhenhua,US,sentence,1,2
+China,G20,document,1,1
+China,India,document,2,2
+China,India,sentence,2,4
+China,John Kerry,document,1,1
+China,John Kerry,sentence,1,2
+China,Jordan,document,1,1
+China,Russia,document,1,1
+China,Russia,sentence,1,2
+China,Sunnylands,document,1,1
+China,Sunnylands,sentence,1,2
+China,The European Union,document,1,1
+China,The European Union,sentence,1,2
+China,US,document,1,1
+China,US,sentence,1,2
+China,the European Union,document,1,1
+China,the European Union,sentence,1,2
+China,the United States,document,2,2
+China,the United States,sentence,2,4
+Colorado,the National Snow and Ice Data Center,document,1,1
+Colorado,the National Snow and Ice Data Center,sentence,1,2
+Copernicus,Copernicus Climate Change Service,document,1,1
+Copernicus,El Nino,document,1,1
+Copernicus,Saharan,document,1,1
+Copernicus,The European Space Agency's,document,1,1
+Copernicus Climate Change Service,El Nino,document,1,1
+Copernicus Climate Change Service,Saharan,document,1,1
+Copernicus Climate Change Service,The European Space Agency's,document,1,1
+Copernicus Climate Change Service,The European Space Agency's,sentence,1,2
+Costa Rica,Costa Rica's,document,1,1
+Costa Rica,National Decarbonization Plan,document,1,1
+Costa Rica's,National Decarbonization Plan,document,1,1
+Costa Rica's,National Decarbonization Plan,sentence,1,2
+Dead Sea,Israel,document,1,1
+Dead Sea,Israel,sentence,1,2
+Dead Sea,Jordan,document,1,1
+Dead Sea,Jordan,sentence,1,2
+Dead Sea,World Bank,document,1,1
+Dead Sea,the Palestinian Authority,document,1,1
+Dead Sea,the Palestinian Authority,sentence,1,2
+Dead Sea,the Red Sea,document,1,1
+Delta,Egypt,document,1,1
+Delta,Egypt,sentence,1,2
+Delta,National Adaptation Plan,document,1,1
+Delta,the Agricultural Research Centre,document,1,1
+Delta,the Nile Delta,document,1,1
+Denmark,Kalundborg Symbiosis,document,1,1
+Denmark,Kalundborg Symbiosis,sentence,1,2
+Derna,Flash,document,1,1
+Derna,Flash,sentence,1,2
+Derna,Libya,document,1,1
+Derna,Libya,sentence,1,2
+Derna,Storm Daniel,document,1,1
+Derna,Storm Daniel,sentence,1,2
+Disi Water Conveyance Project,Jordan,document,1,1
+Disi Water Conveyance Project,Jordan,sentence,1,2
+Djibouti,Sahara,document,1,1
+Djibouti,Sahara,sentence,1,2
+Djibouti,Sahel Initiative,document,1,1
+Djibouti,Sahel Initiative,sentence,1,2
+Djibouti,Senegal,document,1,1
+Djibouti,Senegal,sentence,1,2
+Djibouti,UNEP,document,1,1
+Djibouti,the One Planet Summit,document,1,1
+Dubai,Sustainable City,document,1,1
+Dubai,Sustainable City,sentence,1,2
+Dubai,The United Arab Emirates,document,1,1
+ESA,GRACE-FO,document,1,1
+ESA,GRACE-FO,sentence,1,2
+ESA,Iraq,document,1,1
+ESA,Jordan,document,1,1
+ESA,NASA,document,1,1
+ESA,NASA,sentence,1,2
+ESA,Saudi Arabia,document,1,1
+ESA,Sentinel,document,1,1
+ESA,Sentinel,sentence,1,2
+ESA,the Middle East,document,1,1
+ESA,the Middle East,sentence,1,2
+ETH Zurich,North Africa,document,1,1
+ETH Zurich,Phoenix,document,1,1
+ETH Zurich,Southern Europe,document,1,1
+ETH Zurich,The World Weather Attribution,document,1,1
+ETH Zurich,the Middle East,document,1,1
+ETH Zurich,the Northern Hemisphere,document,1,1
+ETH Zurich,the Northern Hemisphere,sentence,1,2
+EU,The European Union's,document,1,1
+Earth,Sahel,document,1,1
+Earth,The Sahara Desert,document,1,1
+Earth,the Eastern Mediterranean,document,1,1
+Earth,the Eastern Mediterranean,sentence,1,2
+Earth,the Middle East,document,1,1
+East Africa,Ethiopia,document,1,1
+East Africa,Ethiopia,sentence,1,2
+East Africa,Kenya,document,1,1
+East Africa,Kenya,sentence,1,2
+East Africa,Somalia,document,1,1
+East Africa,Somalia,sentence,1,2
+East Coast,Northern Europe,document,1,1
+East Coast,Northern Europe,sentence,1,2
+East Coast,US,document,1,1
+East Coast,US,sentence,1,2
+East Coast,the Atlantic Meridional Overturning Circulation,document,1,1
+East Coast,the Max Planck Institute for Meteorology,document,1,1
+East Coast,the North Atlantic,document,1,1
+East Coast,the North Atlantic,sentence,1,2
+Egypt,National Adaptation Plan,document,1,1
+Egypt,National Adaptation Plan,sentence,1,2
+Egypt,the Agricultural Research Centre,document,1,1
+Egypt,the Nile Delta,document,1,1
+Egypt,the Nile Delta,sentence,1,2
+El Nino,Goddard Institute for Space Studies,document,1,1
+El Nino,NASA,document,1,1
+El Nino,North Africa,document,1,1
+El Nino,North Africa,sentence,1,2
+El Nino,Riyadh,document,1,1
+El Nino,Saharan,document,1,1
+El Nino,Saharan,sentence,1,2
+El Nino,South Asia,document,1,1
+El Nino,Southern Europe,document,1,1
+El Nino,Southern Europe,sentence,1,2
+El Nino,The European Space Agency's,document,1,1
+El Nino,The Global Heat Health Information Network,document,1,1
+El Nino,The Global Heat Health Information Network,sentence,1,2
+El Nino,the Middle East,document,2,2
+El Nino,the Middle East,sentence,1,2
+El Nino,the Northern Hemisphere,document,1,1
+El Nino,the Northern Hemisphere,sentence,1,2
+Emissions Gap Report,UNEP,document,1,1
+Emissions Gap Report,UNEP,sentence,1,2
+Ethiopia,Kenya,document,1,1
+Ethiopia,Kenya,sentence,1,2
+Ethiopia,Somalia,document,1,1
+Ethiopia,Somalia,sentence,1,2
+Europe,Morocco,document,1,1
+Europe,Morocco,sentence,1,2
+Europe,NEOM,document,1,1
+Europe,NEOM,sentence,1,2
+Europe,Netherlands,document,1,1
+Europe,Noor-Ouarzazate,document,1,1
+Europe,River,document,1,1
+Europe,Sahara,document,1,1
+Europe,Sahara,sentence,1,2
+Europe,Saudi Arabia,document,1,1
+Europe,Saudi Arabia,sentence,1,2
+Europe,The Middle East's,document,1,1
+Europe,the Hydrogen Council,document,1,1
+Europe,"the Rhine, Meuse",document,1,1
+FAO,Indonesia,document,1,1
+FAO,Kenya,document,1,1
+FAO,Qu Dongyu,document,1,1
+FAO,Qu Dongyu,sentence,1,2
+FAO,State of Food and Agriculture 2023,document,1,1
+FAO,State of Food and Agriculture 2023,sentence,1,2
+FAO,the Asian Development Bank,document,1,1
+FAO,the Asian Development Bank,sentence,1,2
+FAO,the Jordan Valley,document,1,1
+FAO,the Jordanian Ministry of Agriculture,document,1,1
+FAO,the Jordanian Ministry of Agriculture,sentence,1,2
+FAO,the World Bank,document,1,1
+FAO,the World Bank,sentence,1,2
+Fatih Birol,IEA,document,1,1
+Fatih Birol,IEA,sentence,1,2
+Fatih Birol,Net Zero,document,1,1
+Fatih Birol,The International Energy Agency's,document,1,1
+Flash,Libya,document,1,1
+Flash,Libya,sentence,1,2
+Flash,Storm Daniel,document,1,1
+Flash,Storm Daniel,sentence,1,2
+Friends of the Earth Middle East,Israel,document,1,1
+Friends of the Earth Middle East,Jordan,document,1,1
+Friends of the Earth Middle East,Syria,document,1,1
+Friends of the Earth Middle East,The Jordan River,document,1,1
+G20,India,document,1,1
+G20,Russia,document,1,1
+G20,the United States,document,1,1
+GIZ,IoT,document,1,1
+GIZ,the Jordan Valley,document,1,1
+GIZ,the Jordanian Ministry of Agriculture,document,1,1
+GIZ,the Jordanian Ministry of Agriculture,sentence,1,2
+GLOF,India,document,1,1
+GLOF,India,sentence,1,2
+GLOF,Kush Himalaya,document,1,1
+GLOF,Sikkim,document,1,1
+GLOF,Sikkim,sentence,1,2
+GLOF,Teesta III,document,1,1
+GLOF,Teesta III,sentence,1,2
+GRACE,GRACE-FO,document,1,1
+GRACE,GRACE-FO,sentence,1,2
+GRACE,Science,document,1,1
+GRACE,the Greenland Ice Sheet,document,1,1
+GRACE-FO,Iraq,document,1,1
+GRACE-FO,Jordan,document,1,1
+GRACE-FO,NASA,document,1,1
+GRACE-FO,NASA,sentence,1,2
+GRACE-FO,Saudi Arabia,document,1,1
+GRACE-FO,Science,document,1,1
+GRACE-FO,Sentinel,document,1,1
+GRACE-FO,Sentinel,sentence,1,2
+GRACE-FO,the Greenland Ice Sheet,document,1,1
+GRACE-FO,the Middle East,document,1,1
+GRACE-FO,the Middle East,sentence,1,2
+Geophysical Research Letters,the University of Leeds,document,1,1
+Germany,IBAMA,document,1,1
+Germany,IBAMA,sentence,1,2
+Germany,Lula da Silva,document,1,1
+Germany,Ministry of Environment and Climate Change,document,1,1
+Germany,Norway,document,1,1
+Germany,Norway,sentence,1,2
+Germany,Sharm el-Sheikh,document,1,1
+Germany,UAE,document,1,1
+Germany,UAE,sentence,1,2
+Germany,United Kingdom,document,1,1
+Germany,United Kingdom,sentence,1,2
+Germany,the Amazon Fund,document,1,1
+Germany,the Amazon Fund,sentence,1,2
+Glasgow,India,document,1,1
+Glasgow,Narendra Modi,document,1,1
+Glasgow,Narendra Modi,sentence,1,2
+Glasgow,Nationally Determined Contribution,document,1,1
+Global Risks Report,The World Economic Forum's,document,1,1
+Global Risks Report,The World Economic Forum's,sentence,1,2
+Goddard Institute for Space Studies,NASA,document,1,1
+Goddard Institute for Space Studies,NASA,sentence,1,2
+Goddard Institute for Space Studies,North Africa,document,1,1
+Goddard Institute for Space Studies,Southern Europe,document,1,1
+Goddard Institute for Space Studies,the Middle East,document,1,1
+Gorgon,Western Australia,document,1,1
+Gorgon,Western Australia,sentence,1,2
+Gorgon,the Global CCS Institute,document,1,1
+Greece,Italy,document,1,1
+Greece,Italy,sentence,1,2
+Greece,Mediterranean,document,2,2
+Greece,Mediterranean,sentence,2,4
+Greece,Neom,document,1,1
+Greece,Saudi Arabia,document,1,1
+Greece,Sicily,document,1,1
+Greece,Spain,document,1,1
+Greece,Spain,sentence,1,2
+Greece,The Red Sea's,document,1,1
+Greece,Tunisia,document,1,1
+Greece,Tunisia,sentence,1,2
+Greece,Turkey,document,1,1
+Greece,Turkey,sentence,1,2
+Green Initiative,Middle East Green Initiative,document,1,1
+Green Initiative,Middle East Green Initiative,sentence,1,2
+Green Initiative,Saudi Arabia's,document,1,1
+Green Initiative,Sudair,document,1,1
+Green Initiative,Vision 2030,document,1,1
+Hawaii,Lahaina,document,1,1
+Hawaii,Lahaina,sentence,1,2
+Hawaii,NOAA,document,2,2
+Hawaii,NOAA,sentence,1,2
+Hawaii,the United States,document,1,1
+Hindu Kush,Karakoram,document,1,1
+Hindu Kush,Karakoram,sentence,1,2
+Hindu Kush,Pakistan,document,1,1
+Hindu Kush,The World Health Organization,document,1,1
+Hussein Bin Talal,Jordan,document,1,1
+Hussein Bin Talal,Jordan,sentence,1,2
+Hussein Bin Talal,The United Nations Industrial Development Organization,document,1,1
+IBAMA,Lula da Silva,document,1,1
+IBAMA,Ministry of Environment and Climate Change,document,1,1
+IBAMA,Norway,document,1,1
+IBAMA,Norway,sentence,1,2
+IBAMA,the Amazon Fund,document,1,1
+IBAMA,the Amazon Fund,sentence,1,2
+IEA,Net Zero,document,1,1
+IEA,The International Energy Agency's,document,1,1
+IKEA Foundation,Jordan,document,1,1
+IKEA Foundation,Jordan,sentence,1,2
+IKEA Foundation,UNHCR,document,1,1
+IKEA Foundation,UNHCR,sentence,1,2
+IMF,OECD,document,1,1
+IPCC,Working Group III,document,1,1
+IPCC,Working Group III,sentence,1,2
+India,Kush Himalaya,document,1,1
+India,Narendra Modi,document,1,1
+India,National Solar Mission,document,1,1
+India,National Solar Mission,sentence,1,2
+India,Nationally Determined Contribution,document,1,1
+India,Nationally Determined Contribution,sentence,1,2
+India,Pakistan,document,1,1
+India,Pakistan,sentence,1,2
+India,Rajasthan,document,1,1
+India,Russia,document,1,1
+India,Russia,sentence,1,2
+India,Sikkim,document,1,1
+India,Sikkim,sentence,1,2
+India,South,document,1,1
+India,Southeast Asia,document,1,1
+India,Teesta III,document,1,1
+India,Teesta III,sentence,1,2
+India,The Asian Development Bank,document,1,1
+India,The Bhadla Solar Park,document,1,1
+India,the European Union,document,1,1
+India,the European Union,sentence,1,2
+India,the United States,document,1,1
+India,the United States,sentence,1,2
+Indo-Pacific,Mediterranean,document,1,1
+Indo-Pacific,Mediterranean,sentence,1,2
+Indo-Pacific,Red Sea,document,1,1
+Indo-Pacific,the Aqaba Marine Science Station,document,1,1
+Indo-Pacific,the Aqaba Marine Science Station,sentence,1,2
+Indo-Pacific,the University of Jordan,document,1,1
+Indo-Pacific,the University of Jordan,sentence,1,2
+Indonesia,the Asian Development Bank,document,1,1
+IoT,the Jordan Valley,document,1,1
+IoT,the Jordan Valley,sentence,1,2
+IoT,the Jordanian Ministry of Agriculture,document,1,1
+Iraq,Jordan,document,1,1
+Iraq,Jordan,sentence,1,2
+Iraq,NASA,document,1,1
+Iraq,Saudi Arabia,document,1,1
+Iraq,Saudi Arabia,sentence,1,2
+Iraq,Sentinel,document,1,1
+Iraq,the Middle East,document,1,1
+Israel,Jordan,document,2,2
+Israel,Jordan,sentence,2,4
+Israel,Syria,document,1,1
+Israel,Syria,sentence,1,2
+Israel,The Jordan River,document,1,1
+Israel,World Bank,document,1,1
+Israel,the Palestinian Authority,document,1,1
+Israel,the Palestinian Authority,sentence,1,2
+Israel,the Red Sea,document,1,1
+Italy,Mediterranean,document,1,1
+Italy,Mediterranean,sentence,1,2
+Italy,Neom,document,1,1
+Italy,Saudi Arabia,document,1,1
+Italy,Spain,document,1,1
+Italy,Spain,sentence,1,2
+Italy,The Red Sea's,document,1,1
+John Kerry,Sunnylands,document,1,1
+John Kerry,Sunnylands,sentence,1,2
+John Kerry,US,document,1,1
+John Kerry,US,sentence,1,2
+Jordan,KfW,document,1,1
+Jordan,Lebanon,document,1,1
+Jordan,Lebanon,sentence,1,2
+Jordan,Levant,document,1,1
+Jordan,Libya,document,1,1
+Jordan,Mafraq,document,1,1
+Jordan,Mediterranean,document,1,1
+Jordan,Ministry of Water and Irrigation,document,1,1
+Jordan,Ministry of Water and Irrigation,sentence,1,2
+Jordan,NASA,document,1,1
+Jordan,National Climate Change Policy,document,1,1
+Jordan,National Climate Change Policy,sentence,1,2
+Jordan,North Africa,document,1,1
+Jordan,Qatar,document,1,1
+Jordan,Red Sea,document,1,1
+Jordan,Red Sea,sentence,1,2
+Jordan,Saudi Arabia,document,3,3
+Jordan,Saudi Arabia,sentence,2,4
+Jordan,Science Advances,document,1,1
+Jordan,Sentinel,document,1,1
+Jordan,Songdo,document,1,1
+Jordan,South Asia,document,1,1
+Jordan,South Korea,document,1,1
+Jordan,Syria,document,1,1
+Jordan,Syria,sentence,1,2
+Jordan,The Dead Sea,document,1,1
+Jordan,The European Union,document,1,1
+Jordan,The Green Climate Fund,document,1,1
+Jordan,The International Labour Organization,document,1,1
+Jordan,The Jordan River,document,1,1
+Jordan,The Kingdom of Jordan,document,1,1
+Jordan,The Lancet Planetary Health,document,1,1
+Jordan,The Middle East,document,1,1
+Jordan,The Ministry of Environment,document,1,1
+Jordan,The Royal Scientific Society,document,1,1
+Jordan,The United Nations Industrial Development Organization,document,1,1
+Jordan,Turkey,document,1,1
+Jordan,Turkey,sentence,1,2
+Jordan,UAE,document,1,1
+Jordan,UNDP,document,1,1
+Jordan,UNHCR,document,2,2
+Jordan,UNHCR,sentence,2,4
+Jordan,USAID,document,1,1
+Jordan,World Bank,document,1,1
+Jordan,rainwater harvesting,document,1,1
+Jordan,the Congo Basin,document,1,1
+Jordan,the Congo Basin,sentence,1,2
+Jordan,the European Bank for Reconstruction and Development,document,1,1
+Jordan,the European Space Agency,document,1,1
+Jordan,the European Space Agency,sentence,1,2
+Jordan,the European Union,document,1,1
+Jordan,the Internal Displacement Monitoring Centre,document,1,1
+Jordan,the Jordan River,document,1,1
+Jordan,the Jordan Valley,document,2,2
+Jordan,the Jordan Valley,sentence,1,2
+Jordan,the King Talal Dam reservoir,document,1,1
+Jordan,the King Talal Dam reservoir,sentence,1,2
+Jordan,the Middle East,document,3,3
+Jordan,the National Water Strategy,document,1,1
+Jordan,the National Water Strategy,sentence,1,2
+Jordan,the Palestinian Authority,document,1,1
+Jordan,the Palestinian Authority,sentence,1,2
+Jordan,the Red Sea,document,1,1
+Jordan,the United States,document,1,1
+Jordan,the West Bank,document,1,1
+Jordan,the West Bank,sentence,1,2
+Jordan,the World Bank,document,1,1
+Karakoram,Pakistan,document,1,1
+Karakoram,The World Health Organization,document,1,1
+Kenya,Olkaria,document,1,1
+Kenya,Olkaria,sentence,1,2
+Kenya,Pacific Island,document,1,1
+Kenya,Pacific Island,sentence,1,2
+Kenya,Somalia,document,1,1
+Kenya,Somalia,sentence,1,2
+Kenya,The Climate Justice Alliance,document,1,1
+Kenya,The Global Adaptation Finance Tracker,document,1,1
+Kenya,the African Union,document,1,1
+Kenya,the Japan International Cooperation Agency,document,1,1
+Kenya,the World Bank,document,1,1
+KfW,Ministry of Water and Irrigation,document,1,1
+KfW,USAID,document,1,1
+KfW,USAID,sentence,1,2
+KfW,the National Water Strategy,document,1,1
+KfW,the World Bank,document,1,1
+KfW,the World Bank,sentence,1,2
+Kiribati,Pacific Island,document,1,1
+Kiribati,Pacific Island,sentence,1,2
+Kiribati,Tuvalu,document,1,1
+Kiribati,Tuvalu,sentence,1,2
+Kiribati,the Marshall Islands',document,1,1
+Kush Himalaya,Sikkim,document,1,1
+Kush Himalaya,Teesta III,document,1,1
+Kush Himalayan,the United Nations,document,1,1
+Lahaina,NOAA,document,1,1
+Lahaina,the United States,document,1,1
+Lebanon,Levant,document,1,1
+Lebanon,Libya,document,1,1
+Lebanon,North Africa,document,1,1
+Lebanon,The Middle East,document,1,1
+Lebanon,Turkey,document,1,1
+Lebanon,Turkey,sentence,1,2
+Lebanon,UNHCR,document,1,1
+Lebanon,UNHCR,sentence,1,2
+Lebanon,the Internal Displacement Monitoring Centre,document,1,1
+Levant,Libya,document,1,1
+Levant,Libya,sentence,1,2
+Levant,North Africa,document,1,1
+Levant,North Africa,sentence,1,2
+Levant,The Middle East,document,1,1
+Levant,The Middle East,sentence,1,2
+Levant,Turkey,document,1,1
+Levant,UNHCR,document,1,1
+Levant,the Internal Displacement Monitoring Centre,document,1,1
+Libya,North Africa,document,1,1
+Libya,North Africa,sentence,1,2
+Libya,Storm Daniel,document,1,1
+Libya,Storm Daniel,sentence,1,2
+Libya,The Middle East,document,1,1
+Libya,The Middle East,sentence,1,2
+Libya,Turkey,document,1,1
+Libya,UNHCR,document,1,1
+Libya,the Internal Displacement Monitoring Centre,document,1,1
+Lula da Silva,Ministry of Environment and Climate Change,document,1,1
+Lula da Silva,Ministry of Environment and Climate Change,sentence,1,2
+Lula da Silva,Norway,document,1,1
+Lula da Silva,the Amazon Fund,document,1,1
+Mafraq,The Kingdom of Jordan,document,1,1
+Mafraq,The Kingdom of Jordan,sentence,1,2
+Mafraq,the European Bank for Reconstruction and Development,document,1,1
+Mafraq,the European Bank for Reconstruction and Development,sentence,1,2
+Mali,Niger,document,1,1
+Mali,Niger,sentence,1,2
+Mali,Sahel,document,1,1
+Mali,The World Food Programme,document,1,1
+Marine,The Intergovernmental Panel on Climate Change Special Report,document,1,1
+Masdar City,the International Renewable Energy Agency,document,1,1
+Masdar City,the International Renewable Energy Agency,sentence,1,2
+Medina al-Munawwarah,Saudi Arabia's,document,1,1
+Mediterranean,Neom,document,1,1
+Mediterranean,Red Sea,document,1,1
+Mediterranean,Saudi Arabia,document,1,1
+Mediterranean,Scandinavia,document,1,1
+Mediterranean,Sicily,document,1,1
+Mediterranean,Southern Europe,document,1,1
+Mediterranean,Southern Europe,sentence,1,2
+Mediterranean,Spain,document,1,1
+Mediterranean,Spain,sentence,1,2
+Mediterranean,The Red Sea's,document,1,1
+Mediterranean,Tunisia,document,1,1
+Mediterranean,Tunisia,sentence,1,2
+Mediterranean,Turkey,document,1,1
+Mediterranean,Turkey,sentence,1,2
+Mediterranean,the African Union's Climate Research Centre,document,1,1
+Mediterranean,the Aqaba Marine Science Station,document,1,1
+Mediterranean,the Aqaba Marine Science Station,sentence,1,2
+Mediterranean,the University of Jordan,document,1,1
+Mediterranean,the University of Jordan,sentence,1,2
+Mexico,the Eastern Pacific,document,1,1
+Middle East Green Initiative,Saudi Arabia's,document,1,1
+Middle East Green Initiative,Sudair,document,1,1
+Middle East Green Initiative,Vision 2030,document,1,1
+Ministry of Environment and Climate Change,Norway,document,1,1
+Ministry of Environment and Climate Change,the Amazon Fund,document,1,1
+Ministry of Water and Irrigation,USAID,document,1,1
+Ministry of Water and Irrigation,the National Water Strategy,document,1,1
+Ministry of Water and Irrigation,the National Water Strategy,sentence,1,2
+Ministry of Water and Irrigation,the World Bank,document,1,1
+Morocco,Noor-Ouarzazate,document,1,1
+Morocco,Noor-Ouarzazate,sentence,1,2
+Morocco,Sahara,document,1,1
+Morocco,Sahara,sentence,1,2
+NASA,NOAA,document,1,1
+NASA,NOAA,sentence,1,2
+NASA,North Africa,document,1,1
+NASA,Saudi Arabia,document,1,1
+NASA,Sentinel,document,1,1
+NASA,Sentinel,sentence,1,2
+NASA,Southern Europe,document,1,1
+NASA,the Middle East,document,2,2
+NASA,the Middle East,sentence,1,2
+NASA,the Montreal Protocol,document,1,1
+NEOM,Saudi Arabia,document,1,1
+NEOM,Saudi Arabia,sentence,1,2
+NEOM,The Middle East's,document,1,1
+NEOM,the Hydrogen Council,document,1,1
+NOAA,the Montreal Protocol,document,1,1
+NOAA,the United States,document,1,1
+NOAA,the United States,sentence,1,2
+Narendra Modi,Nationally Determined Contribution,document,1,1
+National Adaptation Plan,the Agricultural Research Centre,document,1,1
+National Adaptation Plan,the Nile Delta,document,1,1
+National Adaptation Plan,the Nile Delta,sentence,1,2
+National Climate Change Policy,The Ministry of Environment,document,1,1
+National Climate Change Policy,UNDP,document,1,1
+National Climate Change Policy,the European Union,document,1,1
+National Solar Mission,Rajasthan,document,1,1
+National Solar Mission,The Bhadla Solar Park,document,1,1
+Nature Climate Change,West Antarctic Ice Sheet,document,1,1
+Nature Climate Change,the Alfred Wegener Institute,document,1,1
+Nature Climate Change,the Alfred Wegener Institute,sentence,1,2
+Nature Climate Change,the Doomsday Glacier,document,1,1
+Neom,Saudi Arabia,document,1,1
+Neom,Saudi Arabia,sentence,1,2
+Neom,Spain,document,1,1
+Neom,The Red Sea's,document,1,1
+Neom,The Red Sea's,sentence,1,2
+Net Zero,The International Energy Agency's,document,1,1
+Net Zero,The International Energy Agency's,sentence,1,2
+Netherlands,River,document,1,1
+Netherlands,River,sentence,1,2
+Netherlands,"the Rhine, Meuse",document,1,1
+Netherlands,"the Rhine, Meuse",sentence,1,2
+New York,the Climate Ambition Summit,document,1,1
+New York,the Climate Ambition Summit,sentence,1,2
+New York,the United Nations General Assembly,document,1,1
+New York,the United Nations General Assembly,sentence,1,2
+Niger,Sahel,document,1,1
+Niger,The World Food Programme,document,1,1
+Noor-Ouarzazate,Sahara,document,1,1
+North Africa,Phoenix,document,1,1
+North Africa,Southern Europe,document,2,2
+North Africa,Southern Europe,sentence,2,4
+North Africa,The International Renewable Energy Agency,document,1,1
+North Africa,The Middle East,document,2,2
+North Africa,The Middle East,sentence,2,4
+North Africa,The World Weather Attribution,document,1,1
+North Africa,The World Weather Attribution,sentence,1,2
+North Africa,Turkey,document,1,1
+North Africa,UNHCR,document,1,1
+North Africa,the Internal Displacement Monitoring Centre,document,1,1
+North Africa,the Middle East,document,2,2
+North Africa,the Middle East,sentence,2,4
+North Africa,the Northern Hemisphere,document,1,1
+Northern Europe,US,document,1,1
+Northern Europe,US,sentence,1,2
+Northern Europe,the Atlantic Meridional Overturning Circulation,document,1,1
+Northern Europe,the Max Planck Institute for Meteorology,document,1,1
+Northern Europe,the North Atlantic,document,1,1
+Northern Europe,the North Atlantic,sentence,1,2
+Norway,the Amazon Fund,document,1,1
+Norway,the Amazon Fund,sentence,1,2
+Olkaria,the African Union,document,1,1
+Olkaria,the Japan International Cooperation Agency,document,1,1
+Pacific Island,The Climate Justice Alliance,document,1,1
+Pacific Island,The Global Adaptation Finance Tracker,document,1,1
+Pacific Island,Tuvalu,document,1,1
+Pacific Island,Tuvalu,sentence,1,2
+Pacific Island,the Marshall Islands',document,1,1
+Pakistan,South,document,1,1
+Pakistan,Southeast Asia,document,1,1
+Pakistan,The Asian Development Bank,document,1,1
+Pakistan,The World Health Organization,document,1,1
+Phoenix,Southern Europe,document,1,1
+Phoenix,The World Weather Attribution,document,1,1
+Phoenix,the Middle East,document,1,1
+Phoenix,the Northern Hemisphere,document,1,1
+Poland,Spain,document,1,1
+Poland,Spain,sentence,1,2
+Poland,The European Investment Bank,document,1,1
+Poland,the North Sea,document,1,1
+Poland,the North Sea,sentence,1,2
+Qatar,Saudi Arabia,document,1,1
+Qatar,Saudi Arabia,sentence,1,2
+Qatar,The International Labour Organization,document,1,1
+Qatar,UAE,document,1,1
+Qatar,UAE,sentence,1,2
+Qatar,the Middle East,document,1,1
+Qatar,the Middle East,sentence,1,2
+Qinghai,the Tibetan Plateau,document,1,1
+Qu Dongyu,State of Food and Agriculture 2023,document,1,1
+Rajasthan,The Bhadla Solar Park,document,1,1
+Rajasthan,The Bhadla Solar Park,sentence,1,2
+Red Sea,Saudi Arabia,document,1,1
+Red Sea,Saudi Arabia,sentence,1,2
+Red Sea,Science Advances,document,1,1
+Red Sea,the Aqaba Marine Science Station,document,1,1
+Red Sea,the University of Jordan,document,1,1
+River,"the Rhine, Meuse",document,1,1
+River,"the Rhine, Meuse",sentence,1,2
+Riyadh,South Asia,document,1,1
+Riyadh,The Global Heat Health Information Network,document,1,1
+Riyadh,the Middle East,document,1,1
+Riyadh,the Northern Hemisphere,document,1,1
+Russia,the United States,document,1,1
+Russia,the United States,sentence,1,2
+Sahara,Sahel Initiative,document,1,1
+Sahara,Sahel Initiative,sentence,1,2
+Sahara,Senegal,document,1,1
+Sahara,Senegal,sentence,1,2
+Sahara,UNEP,document,1,1
+Sahara,the One Planet Summit,document,1,1
+Saharan,The European Space Agency's,document,1,1
+Sahel,The Sahara Desert,document,1,1
+Sahel,The Sahara Desert,sentence,1,2
+Sahel,The World Food Programme,document,1,1
+Sahel Initiative,Senegal,document,1,1
+Sahel Initiative,Senegal,sentence,1,2
+Sahel Initiative,UNEP,document,1,1
+Sahel Initiative,the One Planet Summit,document,1,1
+Saudi Arabia,Science Advances,document,1,1
+Saudi Arabia,Sentinel,document,1,1
+Saudi Arabia,Spain,document,1,1
+Saudi Arabia,Tabuk,document,1,1
+Saudi Arabia,The International Labour Organization,document,1,1
+Saudi Arabia,The Middle East's,document,1,1
+Saudi Arabia,The Red Sea's,document,1,1
+Saudi Arabia,The Red Sea's,sentence,1,2
+Saudi Arabia,UAE,document,1,1
+Saudi Arabia,UAE,sentence,1,2
+Saudi Arabia,the Hydrogen Council,document,1,1
+Saudi Arabia,the King Abdullah University of Science and Technology,document,1,1
+Saudi Arabia,the King Abdullah University of Science and Technology,sentence,1,2
+Saudi Arabia,the Middle East,document,3,3
+Saudi Arabia,the Middle East,sentence,1,2
+Saudi Arabia's,Sudair,document,1,1
+Saudi Arabia's,Sudair,sentence,1,2
+Saudi Arabia's,Vision 2030,document,1,1
+Saudi Arabia's,Vision 2030,sentence,1,2
+Scandinavia,Southern Europe,document,1,1
+Scandinavia,the African Union's Climate Research Centre,document,1,1
+Science,the Atlantic Meridional Overturning Circulation,document,1,1
+Science,the Greenland Ice Sheet,document,2,2
+Science,the Greenland Ice Sheet,sentence,1,2
+Science,the Potsdam Institute for Climate Impact Research,document,1,1
+Science,the West Antarctic Ice Sheet,document,1,1
+Senegal,UNEP,document,1,1
+Senegal,the One Planet Summit,document,1,1
+Sentinel,the Middle East,document,1,1
+Sentinel,the Middle East,sentence,1,2
+Sharm el-Sheikh,UAE,document,1,1
+Sharm el-Sheikh,United Kingdom,document,1,1
+Siberia,the National Academy of Sciences,document,1,1
+Siberia,the National Academy of Sciences,sentence,1,2
+Sicily,Tunisia,document,1,1
+Sicily,Turkey,document,1,1
+Sikkim,Teesta III,document,1,1
+Sikkim,Teesta III,sentence,1,2
+Simon Stiell,UNFCCC,document,1,1
+Simon Stiell,UNFCCC,sentence,1,2
+Simon Stiell,the Bonn Climate Change Conference,document,1,1
+Simon Stiell,the Bonn Climate Change Conference,sentence,1,2
+Singapore,The Tuas Nexus,document,1,1
+Songdo,South Korea,document,1,1
+Songdo,South Korea,sentence,1,2
+Songdo,The Green Climate Fund,document,1,1
+Songdo,The Green Climate Fund,sentence,1,2
+Songdo,the Congo Basin,document,1,1
+South,Southeast Asia,document,1,1
+South,Southeast Asia,sentence,1,2
+South,The Asian Development Bank,document,1,1
+South,The Asian Development Bank,sentence,1,2
+South Asia,Sub-Saharan Africa,document,2,2
+South Asia,Sub-Saharan Africa,sentence,2,4
+South Asia,The Global Heat Health Information Network,document,1,1
+South Asia,The IPCC Working Group II,document,1,1
+South Asia,The Lancet Countdown on Health and Climate Change,document,1,1
+South Asia,The Lancet Countdown on Health and Climate Change,sentence,1,2
+South Asia,The Lancet Planetary Health,document,1,1
+South Asia,The World Bank,document,1,1
+South Asia,The World Bank,sentence,1,2
+South Asia,The World Health Organization,document,1,1
+South Asia,World Bank,document,1,1
+South Asia,the Middle East,document,3,3
+South Asia,the Middle East,sentence,3,6
+South Asia,the Northern Hemisphere,document,1,1
+South Korea,The Green Climate Fund,document,1,1
+South Korea,The Green Climate Fund,sentence,1,2
+South Korea,the Congo Basin,document,1,1
+Southeast Asia,The Asian Development Bank,document,1,1
+Southeast Asia,The Asian Development Bank,sentence,1,2
+Southern Europe,The World Weather Attribution,document,1,1
+Southern Europe,The World Weather Attribution,sentence,1,2
+Southern Europe,the African Union's Climate Research Centre,document,1,1
+Southern Europe,the Middle East,document,2,2
+Southern Europe,the Middle East,sentence,2,4
+Southern Europe,the Northern Hemisphere,document,1,1
+Spain,The European Investment Bank,document,1,1
+Spain,The Red Sea's,document,1,1
+Spain,the North Sea,document,1,1
+Spain,the North Sea,sentence,1,2
+Sub-Saharan Africa,The IPCC Working Group II,document,1,1
+Sub-Saharan Africa,The World Bank,document,1,1
+Sub-Saharan Africa,The World Bank,sentence,1,2
+Sub-Saharan Africa,World Bank,document,1,1
+Sudair,Vision 2030,document,1,1
+Sudair,Vision 2030,sentence,1,2
+Sunnylands,US,document,1,1
+Sunnylands,US,sentence,1,2
+Syria,The Jordan River,document,1,1
+Tabuk,the King Abdullah University of Science and Technology,document,1,1
+Tabuk,the Middle East,document,1,1
+The African Development Bank's,rural health clinics,document,1,1
+The Aletsch Glacier,The World Glacier Monitoring Service,document,1,1
+The Climate Justice Alliance,The Global Adaptation Finance Tracker,document,1,1
+The Coral Triangle Initiative,marine habitat,document,1,1
+The Coral Triangle Initiative,marine habitat,sentence,1,2
+The Dead Sea,the Jordan River,document,1,1
+The Dead Sea,the West Bank,document,1,1
+The Dead Sea's,the Dead Sea,document,1,1
+The Dead Sea's,the Helmholtz Centre for Environmental Research,document,1,1
+The Dead Sea's,the University of Jordan,document,1,1
+The European Investment Bank,the North Sea,document,1,1
+The European Union,the United States,document,1,1
+The European Union,the United States,sentence,1,2
+The Global Biodiversity Framework Monitor,The Mediterranean Sea,document,1,1
+The Global Heat Health Information Network,the Middle East,document,1,1
+The Global Heat Health Information Network,the Northern Hemisphere,document,1,1
+The Global Heat Health Information Network,the Northern Hemisphere,sentence,1,2
+The Green Climate Fund,the Congo Basin,document,1,1
+The International Labour Organization,UAE,document,1,1
+The International Labour Organization,the Middle East,document,1,1
+The International Renewable Energy Agency,The Middle East,document,1,1
+The Kingdom of Jordan,the European Bank for Reconstruction and Development,document,1,1
+The Lancet Countdown on Health and Climate Change,The World Health Organization,document,1,1
+The Lancet Countdown on Health and Climate Change,the Middle East,document,1,1
+The Lancet Countdown on Health and Climate Change,the Middle East,sentence,1,2
+The Lancet Planetary Health,the Middle East,document,1,1
+The Middle East,Turkey,document,1,1
+The Middle East,UNHCR,document,1,1
+The Middle East,the Internal Displacement Monitoring Centre,document,1,1
+The Middle East's,the Hydrogen Council,document,1,1
+The Ministry of Environment,UNDP,document,1,1
+The Ministry of Environment,UNDP,sentence,1,2
+The Ministry of Environment,the European Union,document,1,1
+The Ministry of Environment,the European Union,sentence,1,2
+The Ministry of Health,WHO,document,1,1
+The Royal Scientific Society,rainwater harvesting,document,1,1
+The Royal Scientific Society,rainwater harvesting,sentence,1,2
+The United Nations Environment Programme,UNEP,document,1,1
+The World Bank,World Bank,document,1,1
+The World Health Organization,the Middle East,document,1,1
+The World Meteorological Organization,WMO,document,1,1
+The World Resources Institute,the Democratic Republic of Congo,document,1,1
+The World Weather Attribution,the Middle East,document,1,1
+The World Weather Attribution,the Middle East,sentence,1,2
+The World Weather Attribution,the Northern Hemisphere,document,1,1
+Tunisia,Turkey,document,1,1
+Tunisia,Turkey,sentence,1,2
+Turkey,UNHCR,document,1,1
+Turkey,UNHCR,sentence,1,2
+Turkey,the Internal Displacement Monitoring Centre,document,1,1
+Tuvalu,the Marshall Islands',document,1,1
+UAE,United Kingdom,document,1,1
+UAE,United Kingdom,sentence,1,2
+UAE,the Middle East,document,1,1
+UAE,the Middle East,sentence,1,2
+UNDP,the European Union,document,1,1
+UNDP,the European Union,sentence,1,2
+UNEP,the One Planet Summit,document,1,1
+UNEP,the One Planet Summit,sentence,1,2
+UNFCCC,the Bonn Climate Change Conference,document,1,1
+UNFCCC,the Bonn Climate Change Conference,sentence,1,2
+UNHCR,the Internal Displacement Monitoring Centre,document,1,1
+US,the Atlantic Meridional Overturning Circulation,document,1,1
+US,the Max Planck Institute for Meteorology,document,1,1
+US,the North Atlantic,document,1,1
+US,the North Atlantic,sentence,1,2
+USAID,the National Water Strategy,document,1,1
+USAID,the World Bank,document,1,1
+USAID,the World Bank,sentence,1,2
+Vanuatu,the International Court of Justice,document,1,1
+West Antarctic Ice Sheet,the Alfred Wegener Institute,document,1,1
+West Antarctic Ice Sheet,the Doomsday Glacier,document,1,1
+Western Australia,the Global CCS Institute,document,1,1
+World Bank,the Palestinian Authority,document,1,1
+World Bank,the Red Sea,document,1,1
+the African Union,the Japan International Cooperation Agency,document,1,1
+the African Union,the Japan International Cooperation Agency,sentence,1,2
+the Agricultural Research Centre,the Nile Delta,document,1,1
+the Alfred Wegener Institute,the Doomsday Glacier,document,1,1
+the Aqaba Marine Science Station,the University of Jordan,document,1,1
+the Aqaba Marine Science Station,the University of Jordan,sentence,1,2
+the Atlantic Meridional Overturning Circulation,the Greenland Ice Sheet,document,1,1
+the Atlantic Meridional Overturning Circulation,the Greenland Ice Sheet,sentence,1,2
+the Atlantic Meridional Overturning Circulation,the Max Planck Institute for Meteorology,document,1,1
+the Atlantic Meridional Overturning Circulation,the Max Planck Institute for Meteorology,sentence,1,2
+the Atlantic Meridional Overturning Circulation,the North Atlantic,document,1,1
+the Atlantic Meridional Overturning Circulation,the Potsdam Institute for Climate Impact Research,document,1,1
+the Atlantic Meridional Overturning Circulation,the Potsdam Institute for Climate Impact Research,sentence,1,2
+the Atlantic Meridional Overturning Circulation,the West Antarctic Ice Sheet,document,1,1
+the Atlantic Meridional Overturning Circulation,the West Antarctic Ice Sheet,sentence,1,2
+the Central Bank of Jordan,the Renewable Energy and Energy Efficiency Law,document,1,1
+the Climate Ambition Summit,the United Nations General Assembly,document,1,1
+the Climate Ambition Summit,the United Nations General Assembly,sentence,1,2
+the Dead Sea,the Helmholtz Centre for Environmental Research,document,1,1
+the Dead Sea,the University of Jordan,document,1,1
+the Eastern Mediterranean,the Middle East,document,1,1
+the European Space Agency,the Jordan Valley,document,1,1
+the European Space Agency,the Jordan Valley,sentence,1,2
+the European Space Agency's,the Jordan Valley,document,1,1
+the European Space Agency's,the Jordan Valley,sentence,1,2
+the Greenland Ice Sheet,the Potsdam Institute for Climate Impact Research,document,1,1
+the Greenland Ice Sheet,the Potsdam Institute for Climate Impact Research,sentence,1,2
+the Greenland Ice Sheet,the West Antarctic Ice Sheet,document,1,1
+the Greenland Ice Sheet,the West Antarctic Ice Sheet,sentence,1,2
+the Helmholtz Centre for Environmental Research,the University of Jordan,document,1,1
+the Helmholtz Centre for Environmental Research,the University of Jordan,sentence,1,2
+the Jordan River,the West Bank,document,1,1
+the Jordan Valley,the Jordanian Ministry of Agriculture,document,2,2
+the King Abdullah University of Science and Technology,the Middle East,document,1,1
+the Max Planck Institute for Meteorology,the North Atlantic,document,1,1
+the Middle East,the Northern Hemisphere,document,2,2
+the National Water Strategy,the World Bank,document,1,1
+the Palestinian Authority,the Red Sea,document,1,1
+the Potsdam Institute for Climate Impact Research,the West Antarctic Ice Sheet,document,1,1
+the Potsdam Institute for Climate Impact Research,the West Antarctic Ice Sheet,sentence,1,2
